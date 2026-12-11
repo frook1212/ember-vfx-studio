@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>EMBER VFX STUDIO — Layer Lab 3D (Roblox Exporter)</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%2338bdf8'/><text x='16' y='23' font-size='20' text-anchor='middle' fill='%2309101c'>✦</text></svg>" />
+  <script type="module" crossorigin src="/ember-vfx-studio/assets/index-T0bq2iTm.js"></script>
+  <link rel="stylesheet" crossorigin href="/ember-vfx-studio/assets/index-BcLw9W3-.css">
+</head>
+<body>
+  <!-- Top Header -->
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-icon">✦</div>
+      <span>EMBER VFX STUDIO</span>
+      <span class="badge">LAYER LAB 3D · ROBLOX</span>
+    </div>
+    <div class="top-actions">
+      <button class="btn danger" id="btnReset">Reset · เริ่มงานว่าง</button>
+      <button class="btn" id="btnUndo">↶ Undo</button>
+      <button class="btn" id="btnRedo">↷ Redo</button>
+      <button class="btn" id="btnOpen">เปิด .uvfx.json</button>
+      <button class="btn" id="btnSaveJson">บันทึก .uvfx.json</button>
+      <button class="btn primary" id="btnExportLuau">ดาวน์โหลด .luau</button>
+      <button class="btn gold" id="btnSaveRoblox">⚡ ส่งเข้า Project Ember (Rojo)</button>
+      <input type="file" id="fileOpenInput" accept=".json,.uvfx.json" style="display:none" />
+    </div>
+  </header>
+
+  <!-- 3-Column Studio Workspace -->
+  <main class="studio">
+    <!-- Left Sidebar: Presets / Components / Reference Image -->
+    <aside class="sidebar-left">
+      <div class="panel-head">
+        <span>คลังเอฟเฟกต์ 3D</span>
+        <span id="libCount" style="color:var(--accent)">8 ต้นแบบ</span>
+      </div>
+      <div class="tabs">
+        <button class="tab active" data-tab="seq">ท่าไม้ตาย</button>
+        <button class="tab" data-tab="presets">สำเร็จรูป</button>
+        <button class="tab" data-tab="components">ชิ้นส่วน</button>
+        <button class="tab" data-tab="reference">อ้างอิงรูป</button>
+      </div>
+      <input class="search-box" id="libSearch" placeholder="ค้นหาพรีเซ็ต / ชิ้นส่วน..." />
+      <div class="library-scroll" id="libraryBody"></div>
+    </aside>
+
+    <!-- Center: 3D Viewport + Transport + Timeline -->
+    <section class="center-col">
+      <div class="automix-bar">
+        <div style="display:flex;align-items:center;gap:8px;">
+          <span>🎲</span>
+          <b>Auto Mix · สุ่มชุดสกิล 3D</b>
+          <span style="color:var(--muted);font-size:11.5px;">(ผสมเลเยอร์อัตโนมัติ หรือเลือกพรีเซ็ตทางซ้าย)</span>
+        </div>
+        <div style="display:flex;align-items:center;gap:6px;">
+          <select class="sel" id="selTheme" title="เปลี่ยนสีทั้งชุดในคลิกเดียว (เลเยอร์สีตัดจะคงสีเดิม)" style="width:150px;padding:3px 6px;font-size:11.5px;">
+            <option value="">🎨 ธีมสีทั้งชุด…</option>
+          </select>
+          <button class="btn sm primary" id="btnAutoMix">สุ่มชุดสกิลใหม่</button>
+        </div>
+      </div>
+
+      <div class="comp-title-row">
+        <div>
+          <div style="font-size:10px;color:var(--muted);font-weight:700;" id="compMeta">COMPOSITION / 6 LAYERS</div>
+          <input class="comp-title-input" id="compTitle" value="EarthshatterPursuit" />
+        </div>
+        <div class="viewport-tools">
+          <button class="btn sm active" id="btnCamOrbit">3D Orbit</button>
+          <button class="btn sm" id="btnCamGame">Game Camera</button>
+          <button class="btn sm" id="btnCamFront">Front View</button>
+          <button class="btn sm" id="btnCamTop">Top View</button>
+          <button class="btn sm" id="btnToggleGrid">แสดงกริด</button>
+          <label style="display:flex;align-items:center;gap:5px;font-size:11px;color:var(--muted);margin-left:4px;">
+            Bloom
+            <input type="range" id="bloomSlider" min="0" max="2.0" step="0.05" value="0.7" style="width:70px" />
+          </label>
+        </div>
+      </div>
+
+      <div class="viewport-wrap">
+        <div id="threeContainer"></div>
+        <img id="refOverlay" alt="Reference Overlay" />
+        <button class="hit-toggle" id="btnHitView" style="display:none">🎯 ดูหุ่นโดนท่านี้</button>
+        <div class="viewport-badge">3D COMPOSITE PREVIEW · WEBGL BLOOM</div>
+      </div>
+
+      <!-- Playback & Layer Action Strip -->
+      <div class="transport-bar">
+        <button class="btn sm primary" id="btnPlay">⏸ หยุด</button>
+        <button class="btn sm" id="btnRestart">⏮</button>
+        <button class="btn sm" id="btnPrevF">◀</button>
+        <button class="btn sm" id="btnNextF">▶</button>
+        <span class="frame-readout" id="frameReadout">0 / 140 f</span>
+        <label style="display:flex;align-items:center;gap:4px;font-size:11.5px;">
+          <input type="checkbox" id="chkLoop" checked /> Loop
+        </label>
+        <select class="sel" id="selSpeed" style="width:68px;padding:3px 5px;font-size:11px;">
+          <option value="0.25">0.25x</option>
+          <option value="0.5">0.5x</option>
+          <option value="1" selected>1x</option>
+          <option value="1.5">1.5x</option>
+          <option value="2">2x</option>
+        </select>
+        <label style="display:flex;align-items:center;gap:4px;font-size:11.5px;" title="เล่นแบบอนิเมะ 15 fps (ค้างภาพทุก 4 เฟรม)">
+          <input type="checkbox" id="chkAnime" /> 15fps อนิเมะ
+        </label>
+        <div style="flex:1"></div>
+        <button class="btn sm" id="btnMirror">↔ Mirror</button>
+        <button class="btn sm" id="btnDupLayer">คัดลอกเลเยอร์</button>
+        <button class="btn sm" id="btnSoloLayer">Solo</button>
+        <button class="btn sm danger" id="btnDelLayer">ลบเลเยอร์</button>
+      </div>
+      <input type="range" class="scrubber" id="frameScrubber" min="0" max="140" value="0" />
+
+      <!-- Multi-Layer Timeline -->
+      <div class="timeline-box" id="timelineBox"></div>
+    </section>
+
+    <!-- Right Sidebar: Per-Layer Inspector -->
+    <aside class="sidebar-right" id="inspectorBody"></aside>
+  </main>
+
+  <div class="toast" id="toast"></div>
+</body>
+</html>
