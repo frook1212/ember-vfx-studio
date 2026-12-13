@@ -1,0 +1,688 @@
+{
+ "version": 1,
+ "sounds": [
+  {
+   "id": "layers/void_cloud_form",
+   "label": "เมฆดาวก่อตัว",
+   "group": "Void / หลุมดำ · ElevenLabs",
+   "files": [
+    "layers/void_cloud_form.mp3"
+   ]
+  },
+  {
+   "id": "layers/void_dimension_rip",
+   "label": "ฉีกมิติ",
+   "group": "Void / หลุมดำ · ElevenLabs",
+   "files": [
+    "layers/void_dimension_rip.mp3"
+   ]
+  },
+  {
+   "id": "layers/void_falling_star",
+   "label": "ดาวตกมืด",
+   "group": "Void / หลุมดำ · ElevenLabs",
+   "files": [
+    "layers/void_falling_star.mp3",
+    "layers/void_falling_star_2.mp3",
+    "layers/void_falling_star_3.mp3",
+    "layers/void_falling_star_4.mp3"
+   ]
+  },
+  {
+   "id": "layers/void_gravity_pull",
+   "label": "ดูดลม/แสงเข้า",
+   "group": "Void / หลุมดำ · ElevenLabs",
+   "files": [
+    "layers/void_gravity_pull.mp3",
+    "layers/void_gravity_pull_2.mp3"
+   ]
+  },
+  {
+   "id": "layers/void_hum",
+   "label": "ฮัมหลุมดำ",
+   "group": "Void / หลุมดำ · ElevenLabs",
+   "files": [
+    "layers/void_hum.mp3",
+    "layers/void_hum_2.mp3"
+   ]
+  },
+  {
+   "id": "layers/void_metal_groan",
+   "label": "มิติบิดงอ",
+   "group": "Void / หลุมดำ · ElevenLabs",
+   "files": [
+    "layers/void_metal_groan.mp3",
+    "layers/void_metal_groan_2.mp3",
+    "layers/void_metal_groan_3.mp3",
+    "layers/void_metal_groan_4.mp3"
+   ]
+  },
+  {
+   "id": "layers/void_meteor_hit",
+   "label": "อุกกาบาตกระแทก",
+   "group": "Void / หลุมดำ · ElevenLabs",
+   "files": [
+    "layers/void_meteor_hit.mp3"
+   ]
+  },
+  {
+   "id": "layers/void_open",
+   "label": "เปิดหลุมดำ",
+   "group": "Void / หลุมดำ · ElevenLabs",
+   "files": [
+    "layers/void_open.mp3"
+   ]
+  },
+  {
+   "id": "layers/void_seismic_drop",
+   "label": "ระเบิดพลังมืด",
+   "group": "Void / หลุมดำ · ElevenLabs",
+   "files": [
+    "layers/void_seismic_drop.mp3",
+    "layers/void_seismic_drop_2.mp3"
+   ]
+  },
+  {
+   "id": "layers/void_shockwave",
+   "label": "คลื่นกระแทกต่ำ",
+   "group": "Void / หลุมดำ · ElevenLabs",
+   "files": [
+    "layers/void_shockwave.mp3",
+    "layers/void_shockwave_2.mp3",
+    "layers/void_shockwave_3.mp3"
+   ]
+  },
+  {
+   "id": "layers/void_slowmo_grav",
+   "label": "แรงโน้มถ่วงสโลว์",
+   "group": "Void / หลุมดำ · ElevenLabs",
+   "files": [
+    "layers/void_slowmo_grav.mp3",
+    "layers/void_slowmo_grav_2.mp3",
+    "layers/void_slowmo_grav_3.mp3"
+   ]
+  },
+  {
+   "id": "layers/void_small_implode",
+   "label": "ยุบตัวสั้น",
+   "group": "Void / หลุมดำ · ElevenLabs",
+   "files": [
+    "layers/void_small_implode.mp3",
+    "layers/void_small_implode_2.mp3"
+   ]
+  },
+  {
+   "id": "layers/void_star_charge",
+   "label": "ชาร์จดาวมืด",
+   "group": "Void / หลุมดำ · ElevenLabs",
+   "files": [
+    "layers/void_star_charge.mp3",
+    "layers/void_star_charge_2.mp3",
+    "layers/void_star_charge_3.mp3"
+   ]
+  },
+  {
+   "id": "layers/void_sub_cosmic",
+   "label": "เบสจักรวาล",
+   "group": "Void / หลุมดำ · ElevenLabs",
+   "files": [
+    "layers/void_sub_cosmic.mp3",
+    "layers/void_sub_cosmic_2.mp3"
+   ]
+  },
+  {
+   "id": "layers/beam_charge",
+   "label": "ชาร์จลำแสง",
+   "group": "ElevenLabs",
+   "files": [
+    "layers/beam_charge.mp3"
+   ]
+  },
+  {
+   "id": "layers/beam_loop",
+   "label": "ลำแสงค้าง (วน)",
+   "group": "ElevenLabs",
+   "files": [
+    "layers/beam_loop.mp3"
+   ]
+  },
+  {
+   "id": "layers/blade_zip",
+   "label": "ฟันมิติ",
+   "group": "ElevenLabs",
+   "files": [
+    "layers/blade_zip.mp3"
+   ]
+  },
+  {
+   "id": "layers/fan_chime",
+   "label": "พัดทอง+ระฆัง",
+   "group": "ElevenLabs",
+   "files": [
+    "layers/fan_chime.mp3"
+   ]
+  },
+  {
+   "id": "layers/ink_whip",
+   "label": "แพรหมึกสะบัด",
+   "group": "ElevenLabs",
+   "files": [
+    "layers/ink_whip.mp3"
+   ]
+  },
+  {
+   "id": "layers/laser_zing",
+   "label": "เลเซอร์มิติ",
+   "group": "ElevenLabs",
+   "files": [
+    "layers/laser_zing.mp3"
+   ]
+  },
+  {
+   "id": "layers/paper_flutter",
+   "label": "กระดาษกระพือ",
+   "group": "ElevenLabs",
+   "files": [
+    "layers/paper_flutter.mp3"
+   ]
+  },
+  {
+   "id": "layers/prism_shatter",
+   "label": "แก้วปริซึมแตก",
+   "group": "ElevenLabs",
+   "files": [
+    "layers/prism_shatter.mp3"
+   ]
+  },
+  {
+   "id": "layers/timestop_tick",
+   "label": "หยุดเวลา",
+   "group": "ElevenLabs",
+   "files": [
+    "layers/timestop_tick.mp3"
+   ]
+  },
+  {
+   "id": "layers/sub_boom",
+   "label": "เบสระเบิดลึก",
+   "group": "สังเคราะห์ (ชั่วคราว)",
+   "files": [
+    "layers/sub_boom.wav"
+   ]
+  },
+  {
+   "id": "layers/sub_drop",
+   "label": "เบสกระแทกสั้น",
+   "group": "สังเคราะห์ (ชั่วคราว)",
+   "files": [
+    "layers/sub_drop.wav"
+   ]
+  },
+  {
+   "id": "layers/vacuum_cut",
+   "label": "วูบตัดก่อนชน",
+   "group": "สังเคราะห์ (ชั่วคราว)",
+   "files": [
+    "layers/vacuum_cut.wav"
+   ]
+  },
+  {
+   "id": "layers/void_clock_click",
+   "label": "นาฬิกาคลิก",
+   "group": "สังเคราะห์ (ชั่วคราว)",
+   "files": [
+    "layers/void_clock_click.wav"
+   ]
+  },
+  {
+   "id": "layers/void_dark_beam_loop",
+   "label": "ลำแสงมืด (วน)",
+   "group": "สังเคราะห์ (ชั่วคราว)",
+   "files": [
+    "layers/void_dark_beam_loop.wav"
+   ]
+  },
+  {
+   "id": "layers/void_glass_crack",
+   "label": "กระจกร้าว",
+   "group": "สังเคราะห์ (ชั่วคราว)",
+   "files": [
+    "layers/void_glass_crack.wav"
+   ]
+  },
+  {
+   "id": "layers/void_harmonica_note",
+   "label": "โน้ตแก้ว",
+   "group": "สังเคราะห์ (ชั่วคราว)",
+   "files": [
+    "layers/void_harmonica_note.wav"
+   ]
+  },
+  {
+   "id": "layers/void_metal_clank",
+   "label": "เหล็กกระทบ",
+   "group": "สังเคราะห์ (ชั่วคราว)",
+   "files": [
+    "layers/void_metal_clank.wav"
+   ]
+  },
+  {
+   "id": "layers/void_plasma_tear",
+   "label": "พลาสมาฉีก",
+   "group": "สังเคราะห์ (ชั่วคราว)",
+   "files": [
+    "layers/void_plasma_tear.wav"
+   ]
+  },
+  {
+   "id": "layers/void_star_chime",
+   "label": "ระฆังดาว",
+   "group": "สังเคราะห์ (ชั่วคราว)",
+   "files": [
+    "layers/void_star_chime.wav"
+   ]
+  },
+  {
+   "id": "layers/void_sub_implode",
+   "label": "เบสยุบตัว",
+   "group": "สังเคราะห์ (ชั่วคราว)",
+   "files": [
+    "layers/void_sub_implode.wav"
+   ]
+  },
+  {
+   "id": "layers/whoosh_rev",
+   "label": "ดูดลมเข้า",
+   "group": "สังเคราะห์ (ชั่วคราว)",
+   "files": [
+    "layers/whoosh_rev.wav"
+   ]
+  },
+  {
+   "id": "arrow",
+   "label": "arrow",
+   "group": "เสียงในเกม",
+   "files": [
+    "game/arrow.wav",
+    "game/arrow_2.wav"
+   ]
+  },
+  {
+   "id": "blizzard",
+   "label": "blizzard",
+   "group": "เสียงในเกม",
+   "files": [
+    "game/blizzard.wav"
+   ]
+  },
+  {
+   "id": "block",
+   "label": "block",
+   "group": "เสียงในเกม",
+   "files": [
+    "game/block.wav",
+    "game/block_2.wav",
+    "game/block_3.wav",
+    "game/block_4.wav",
+    "game/block_5.wav",
+    "game/block_6.wav"
+   ]
+  },
+  {
+   "id": "bonfire",
+   "label": "bonfire",
+   "group": "เสียงในเกม",
+   "files": [
+    "game/bonfire.wav"
+   ]
+  },
+  {
+   "id": "boss_down",
+   "label": "boss down",
+   "group": "เสียงในเกม",
+   "files": [
+    "game/boss_down.wav"
+   ]
+  },
+  {
+   "id": "channel",
+   "label": "channel",
+   "group": "เสียงในเกม",
+   "files": [
+    "game/channel.wav"
+   ]
+  },
+  {
+   "id": "check_good",
+   "label": "check good",
+   "group": "เสียงในเกม",
+   "files": [
+    "game/check_good.wav"
+   ]
+  },
+  {
+   "id": "check_miss",
+   "label": "check miss",
+   "group": "เสียงในเกม",
+   "files": [
+    "game/check_miss.wav"
+   ]
+  },
+  {
+   "id": "chest_open",
+   "label": "chest open",
+   "group": "เสียงในเกม",
+   "files": [
+    "game/chest_open.wav"
+   ]
+  },
+  {
+   "id": "curse",
+   "label": "curse",
+   "group": "เสียงในเกม",
+   "files": [
+    "game/curse.wav"
+   ]
+  },
+  {
+   "id": "day_start",
+   "label": "day start",
+   "group": "เสียงในเกม",
+   "files": [
+    "game/day_start.wav"
+   ]
+  },
+  {
+   "id": "dodge",
+   "label": "dodge",
+   "group": "เสียงในเกม",
+   "files": [
+    "game/dodge.wav"
+   ]
+  },
+  {
+   "id": "enemy_alert",
+   "label": "enemy alert",
+   "group": "เสียงในเกม",
+   "files": [
+    "game/enemy_alert.wav",
+    "game/enemy_alert_2.wav",
+    "game/enemy_alert_3.wav"
+   ]
+  },
+  {
+   "id": "enemy_die",
+   "label": "enemy die",
+   "group": "เสียงในเกม",
+   "files": [
+    "game/enemy_die.wav",
+    "game/enemy_die_2.wav",
+    "game/enemy_die_3.wav",
+    "game/enemy_die_4.wav",
+    "game/enemy_die_5.wav"
+   ]
+  },
+  {
+   "id": "explosion",
+   "label": "explosion",
+   "group": "เสียงในเกม",
+   "files": [
+    "game/explosion.wav"
+   ]
+  },
+  {
+   "id": "fireball",
+   "label": "fireball",
+   "group": "เสียงในเกม",
+   "files": [
+    "game/fireball.wav"
+   ]
+  },
+  {
+   "id": "flask",
+   "label": "flask",
+   "group": "เสียงในเกม",
+   "files": [
+    "game/flask.wav"
+   ]
+  },
+  {
+   "id": "freeze",
+   "label": "freeze",
+   "group": "เสียงในเกม",
+   "files": [
+    "game/freeze.wav"
+   ]
+  },
+  {
+   "id": "gold",
+   "label": "gold",
+   "group": "เสียงในเกม",
+   "files": [
+    "game/gold.wav"
+   ]
+  },
+  {
+   "id": "grimoire_level",
+   "label": "grimoire level",
+   "group": "เสียงในเกม",
+   "files": [
+    "game/grimoire_level.wav"
+   ]
+  },
+  {
+   "id": "guard_break",
+   "label": "guard break",
+   "group": "เสียงในเกม",
+   "files": [
+    "game/guard_break.wav",
+    "game/guard_break_2.wav",
+    "game/guard_break_3.wav"
+   ]
+  },
+  {
+   "id": "hit",
+   "label": "hit",
+   "group": "เสียงในเกม",
+   "files": [
+    "game/hit.wav",
+    "game/hit_2.wav",
+    "game/hit_3.wav",
+    "game/hit_4.wav",
+    "game/hit_5.wav",
+    "game/hit_6.wav"
+   ]
+  },
+  {
+   "id": "hit_heavy",
+   "label": "hit heavy",
+   "group": "เสียงในเกม",
+   "files": [
+    "game/hit_heavy.wav",
+    "game/hit_heavy_2.wav",
+    "game/hit_heavy_3.wav",
+    "game/hit_heavy_4.wav",
+    "game/hit_heavy_5.wav",
+    "game/hit_heavy_6.wav"
+   ]
+  },
+  {
+   "id": "hurt",
+   "label": "hurt",
+   "group": "เสียงในเกม",
+   "files": [
+    "game/hurt.wav",
+    "game/hurt_2.wav",
+    "game/hurt_3.wav"
+   ]
+  },
+  {
+   "id": "ice_cast",
+   "label": "ice cast",
+   "group": "เสียงในเกม",
+   "files": [
+    "game/ice_cast.wav"
+   ]
+  },
+  {
+   "id": "ice_shatter",
+   "label": "ice shatter",
+   "group": "เสียงในเกม",
+   "files": [
+    "game/ice_shatter.wav"
+   ]
+  },
+  {
+   "id": "level_up",
+   "label": "level up",
+   "group": "เสียงในเกม",
+   "files": [
+    "game/level_up.wav"
+   ]
+  },
+  {
+   "id": "lightning",
+   "label": "lightning",
+   "group": "เสียงในเกม",
+   "files": [
+    "game/lightning.wav"
+   ]
+  },
+  {
+   "id": "meteor",
+   "label": "meteor",
+   "group": "เสียงในเกม",
+   "files": [
+    "game/meteor.wav"
+   ]
+  },
+  {
+   "id": "night_fall",
+   "label": "night fall",
+   "group": "เสียงในเกม",
+   "files": [
+    "game/night_fall.wav"
+   ]
+  },
+  {
+   "id": "parry",
+   "label": "parry",
+   "group": "เสียงในเกม",
+   "files": [
+    "game/parry.wav",
+    "game/parry_2.wav",
+    "game/parry_3.wav"
+   ]
+  },
+  {
+   "id": "pickup",
+   "label": "pickup",
+   "group": "เสียงในเกม",
+   "files": [
+    "game/pickup.wav"
+   ]
+  },
+  {
+   "id": "revive",
+   "label": "revive",
+   "group": "เสียงในเกม",
+   "files": [
+    "game/revive.wav"
+   ]
+  },
+  {
+   "id": "riposte",
+   "label": "riposte",
+   "group": "เสียงในเกม",
+   "files": [
+    "game/riposte.wav",
+    "game/riposte_2.wav",
+    "game/riposte_3.wav"
+   ]
+  },
+  {
+   "id": "roar",
+   "label": "roar",
+   "group": "เสียงในเกม",
+   "files": [
+    "game/roar.wav"
+   ]
+  },
+  {
+   "id": "roll",
+   "label": "roll",
+   "group": "เสียงในเกม",
+   "files": [
+    "game/roll.wav"
+   ]
+  },
+  {
+   "id": "select",
+   "label": "select",
+   "group": "เสียงในเกม",
+   "files": [
+    "game/select.wav"
+   ]
+  },
+  {
+   "id": "shield_block",
+   "label": "shield block",
+   "group": "เสียงในเกม",
+   "files": [
+    "game/shield_block.wav"
+   ]
+  },
+  {
+   "id": "slam",
+   "label": "slam",
+   "group": "เสียงในเกม",
+   "files": [
+    "game/slam.wav",
+    "game/slam_2.wav"
+   ]
+  },
+  {
+   "id": "swing",
+   "label": "swing",
+   "group": "เสียงในเกม",
+   "files": [
+    "game/swing.wav",
+    "game/swing_2.wav",
+    "game/swing_3.wav",
+    "game/swing_4.wav"
+   ]
+  },
+  {
+   "id": "swing_heavy",
+   "label": "swing heavy",
+   "group": "เสียงในเกม",
+   "files": [
+    "game/swing_heavy.wav"
+   ]
+  },
+  {
+   "id": "team_wipe",
+   "label": "team wipe",
+   "group": "เสียงในเกม",
+   "files": [
+    "game/team_wipe.wav"
+   ]
+  },
+  {
+   "id": "ultimate",
+   "label": "ultimate",
+   "group": "เสียงในเกม",
+   "files": [
+    "game/ultimate.wav"
+   ]
+  },
+  {
+   "id": "wolf",
+   "label": "wolf",
+   "group": "เสียงในเกม",
+   "files": [
+    "game/wolf.wav"
+   ]
+  }
+ ]
+}
