@@ -2,6 +2,98 @@
  "version": 1,
  "sounds": [
   {
+   "id": "layers/cube_corner_pin",
+   "label": "ปักมุมลูกบาศก์",
+   "group": "Mana Cube · ElevenLabs",
+   "files": [
+    "layers/cube_corner_pin.mp3",
+    "layers/cube_corner_pin_2.mp3",
+    "layers/cube_corner_pin_3.mp3",
+    "layers/cube_corner_pin_4.mp3"
+   ]
+  },
+  {
+   "id": "layers/cube_drag_loop",
+   "label": "ลากขยายพื้น (วน)",
+   "group": "Mana Cube · ElevenLabs",
+   "files": [
+    "layers/cube_drag_loop.mp3",
+    "layers/cube_drag_loop_2.mp3"
+   ]
+  },
+  {
+   "id": "layers/cube_lock",
+   "label": "ล็อกพื้น CUBE",
+   "group": "Mana Cube · ElevenLabs",
+   "files": [
+    "layers/cube_lock.mp3",
+    "layers/cube_lock_2.mp3",
+    "layers/cube_lock_3.mp3"
+   ]
+  },
+  {
+   "id": "layers/cube_emerge",
+   "label": "ลูกบาศก์โผล่ขึ้น",
+   "group": "Mana Cube · ElevenLabs",
+   "files": [
+    "layers/cube_emerge.mp3",
+    "layers/cube_emerge_2.mp3",
+    "layers/cube_emerge_3.mp3"
+   ]
+  },
+  {
+   "id": "layers/cube_slash",
+   "label": "ฟันเฉือนลูกบาศก์",
+   "group": "Mana Cube · ElevenLabs",
+   "files": [
+    "layers/cube_slash.mp3",
+    "layers/cube_slash_2.mp3",
+    "layers/cube_slash_3.mp3",
+    "layers/cube_slash_4.mp3"
+   ]
+  },
+  {
+   "id": "layers/cube_zap",
+   "label": "สายฟ้ารอยแยก",
+   "group": "Mana Cube · ElevenLabs",
+   "files": [
+    "layers/cube_zap.mp3",
+    "layers/cube_zap_2.mp3",
+    "layers/cube_zap_3.mp3"
+   ]
+  },
+  {
+   "id": "layers/cube_crush",
+   "label": "บีบอัดรูนล็อก",
+   "group": "Mana Cube · ElevenLabs",
+   "files": [
+    "layers/cube_crush.mp3",
+    "layers/cube_crush_2.mp3",
+    "layers/cube_crush_3.mp3",
+    "layers/cube_crush_4.mp3"
+   ]
+  },
+  {
+   "id": "layers/cube_burst",
+   "label": "ระเบิดลูกบาศก์",
+   "group": "Mana Cube · ElevenLabs",
+   "files": [
+    "layers/cube_burst.mp3",
+    "layers/cube_burst_2.mp3",
+    "layers/cube_burst_3.mp3"
+   ]
+  },
+  {
+   "id": "layers/cube_debris",
+   "label": "เศษผลึกกระเด็น",
+   "group": "Mana Cube · ElevenLabs",
+   "files": [
+    "layers/cube_debris.mp3",
+    "layers/cube_debris_2.mp3",
+    "layers/cube_debris_3.mp3"
+   ]
+  },
+  {
    "id": "layers/void_cloud_form",
    "label": "เมฆดาวก่อตัว",
    "group": "Void / หลุมดำ · ElevenLabs",
